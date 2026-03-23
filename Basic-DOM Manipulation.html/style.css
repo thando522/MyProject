@@ -1,0 +1,37 @@
+body {
+    text-align: center;
+    background-color: darkcyan;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-seriff;
+    text-decoration: wavy;
+    color: white
+}
+
+h2 {
+    text-decoration: line-through;
+    color: aqua;
+}
+
+#calculate {
+    font-size: 50px;
+    margin-bottom: 30px;
+    color: red;
+}
+
+.Buttons button {
+    cursor: pointer;
+    border: 20px;
+    border-radius: 50px;
+    padding: 5px 10px;
+}
+
+#increment {
+    background-color: burlywood;
+}
+
+#decrement {
+    background-color: burlywood
+}
+
+#reset {
+    background-color: burlywood;
+}

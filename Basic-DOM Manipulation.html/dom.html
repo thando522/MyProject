@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic DOM Manipulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>DOM MANIPULATION</h2>
+
+    <div class="section">
+        <h1 id="calculate">0</h1>
+
+        <div class="Buttons">
+            <button id="increment">+</button>
+            <button id="decrement">-</button>
+            <button id="reset">reset</button>
+        </div>
+
+
+    </div>
+
+    <script>
+        // Store counter value
+        let count = 0;
+
+        // Select DOM elements (FIXED ID)
+        const countDisplay = document.getElementById("calculate");
+        const incrementBtn = document.getElementById("increment");
+        const decrementBtn = document.getElementById("decrement");
+        const resetBtn = document.getElementById("reset");
+
+        // Update display function
+        function updateDisplay() {
+            countDisplay.textContent = count;
+        }
+
+        // Increment
+        incrementBtn.addEventListener("click", function () {
+            count++;
+            updateDisplay();
+        });
+
+        // Decrement (prevent going below 0)
+        decrementBtn.addEventListener("click", function () {
+            if (count > 0) {
+                count--;
+                updateDisplay();
+            }
+        });
+
+        // Reset
+        resetBtn.addEventListener("click", function () {
+            count = 0;
+            updateDisplay();
+        });
+    </script>
+
+</body>
+
+</html>
